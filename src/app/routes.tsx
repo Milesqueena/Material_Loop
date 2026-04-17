@@ -1,4 +1,4 @@
-import { createBrowserRouter } from "react-router";
+import { createHashRouter as createBrowserRouter } from "react-router";
 import Root from "./components/Root";
 import Home from "./pages/Home";
 import CircularMarket from "./pages/CircularMarket";
